@@ -1,0 +1,21 @@
+CLAUDE.md
+
+# Raw footage, extracted frames, CVAT exports and datasets: never commit (rights)
+data/
+pilot_export/
+*.mp4
+*.mkv
+*.mov
+*.jpg
+*.jpeg
+*.png
+
+# Training outputs and model weights
+runs/
+*.pt
+*.cache
+
+# Python
+__pycache__/
+*.pyc
+.venv/
